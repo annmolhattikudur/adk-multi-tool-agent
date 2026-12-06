@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and local settings: never commit
+.env
+
+# ADK local dev data (sessions database, artifacts)
+.adk/

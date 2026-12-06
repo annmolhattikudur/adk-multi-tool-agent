@@ -1,0 +1,8 @@
+# Local development (your laptop / Cloud Shell). Install with:
+#   pip install -r requirements-dev.txt
+#   mcp      -> McpToolset + our MCP server (step 6)
+#   a2a      -> RemoteA2aAgent + to_a2a (step 7)
+#   gcp, otel-gcp -> export traces/logs/metrics to Google Cloud (--otel_to_cloud)
+google-adk[mcp,a2a,gcp,otel-gcp]==2.16.0
+tzdata
+pytest
